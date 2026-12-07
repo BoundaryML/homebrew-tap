@@ -5,25 +5,25 @@ class Baml < Formula
 
   on_macos do
     on_arm do
-      url "https://github.com/BoundaryML/baml/releases/download/baml-wrapper-0.4.0/baml-wrapper-no-self-update-0.4.0-aarch64-apple-darwin.tar.gz"
-      sha256 "d66f34d20f23da02e709c35e560f9933010b30fc7aec092e4a1e4ffde8ca5fa1"
+      url "https://github.com/BoundaryML/baml/releases/download/baml-wrapper-0.4.1/baml-wrapper-no-self-update-0.4.1-aarch64-apple-darwin.tar.gz"
+      sha256 "397f3d82f5f6e854f0d33ad7a9197789946caa28b05e2b88ed25e5099eeba013"
     end
 
     on_intel do
-      url "https://github.com/BoundaryML/baml/releases/download/baml-wrapper-0.4.0/baml-wrapper-no-self-update-0.4.0-x86_64-apple-darwin.tar.gz"
-      sha256 "7f2ab1f4b4708cc12699bed221b43c2f356da2bf33471255a0478cba9bfe1e9c"
+      url "https://github.com/BoundaryML/baml/releases/download/baml-wrapper-0.4.1/baml-wrapper-no-self-update-0.4.1-x86_64-apple-darwin.tar.gz"
+      sha256 "606690a15decfb34892cbdf335a9ada146a7bbbe4aab41e7310173984e858c9e"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/BoundaryML/baml/releases/download/baml-wrapper-0.4.0/baml-wrapper-no-self-update-0.4.0-aarch64-unknown-linux-gnu.tar.gz"
-      sha256 "3a66650a9f8e6ed31ae17b018448094c9d25c5b31f3ffb915a1f7afeee838173"
+      url "https://github.com/BoundaryML/baml/releases/download/baml-wrapper-0.4.1/baml-wrapper-no-self-update-0.4.1-aarch64-unknown-linux-gnu.tar.gz"
+      sha256 "bd67461416598a4e3d9530bf249f651191dbefd03644b9b15dfccbed6329a7dc"
     end
 
     on_intel do
-      url "https://github.com/BoundaryML/baml/releases/download/baml-wrapper-0.4.0/baml-wrapper-no-self-update-0.4.0-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "ad19f8dea0edfa35dfe7ffd522a91815caa6c872f7e8a72afc5ed9d1c153353e"
+      url "https://github.com/BoundaryML/baml/releases/download/baml-wrapper-0.4.1/baml-wrapper-no-self-update-0.4.1-x86_64-unknown-linux-gnu.tar.gz"
+      sha256 "9797273129aa6524680b7d18cf5b71d173ea997ca6d39c01409d9937a63d17d7"
     end
   end
 
@@ -67,7 +67,7 @@ class Baml < Formula
     ENV["BAML_TOOLCHAIN"] = (testpath/"baml-cli").to_s
 
     version_output = shell_output("#{bin}/baml --version")
-    assert_match "baml wrapper 0.4.0", version_output
+    assert_match "baml wrapper 0.4.1", version_output
     assert_match "Homebrew CLI fixture", version_output
     assert_match "installed toolchains: (none)",
                  shell_output("#{bin}/baml toolchain list")
